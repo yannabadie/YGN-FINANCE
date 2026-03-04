@@ -1,0 +1,8 @@
+notebooklm-py
+httpx
+apscheduler>=3.10
+pydantic>=2.0
+feedparser
+arxiv
+rich
+pyyaml

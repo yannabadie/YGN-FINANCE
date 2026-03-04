@@ -1,0 +1,189 @@
+# YGN-FINANCE Source Configuration
+# Defines scraper targets, keywords, and scheduling
+
+scoring:
+  push_threshold: 6       # Minimum score to push to domain notebooks
+  meta_threshold: 8       # Minimum score to push to META notebook
+  recency_bonus_days: 30  # Days within which sources get a recency bonus
+
+notebooks:
+  trading:
+    name: "YGN-FINANCE-TRADING"
+    domains: [trading]
+  risk:
+    name: "YGN-FINANCE-RISK"
+    domains: [risk, compliance]
+  advisory:
+    name: "YGN-FINANCE-ADVISORY"
+    domains: [advisory, insurance]
+  defi:
+    name: "YGN-FINANCE-DEFI"
+    domains: [defi, payments]
+  general:
+    name: "YGN-FINANCE-GENERAL"
+    domains: [credit, data]
+  meta:
+    name: "YGN-FINANCE-META"
+    domains: []  # All domains, filtered by meta_threshold
+
+rotation:
+  max_sources_per_notebook: 50
+  strategy: "oldest_lowest_score"  # Remove oldest with lowest score first
+
+scrapers:
+  arxiv:
+    enabled: true
+    interval_hours: 6
+    categories:
+      - "cs.AI"
+      - "cs.LG"
+      - "cs.MA"       # Multi-Agent Systems
+      - "q-fin.CP"    # Computational Finance
+      - "q-fin.PM"    # Portfolio Management
+      - "q-fin.RM"    # Risk Management
+      - "q-fin.TR"    # Trading and Market Microstructure
+      - "q-fin.ST"    # Statistical Finance
+    keywords:
+      - "autonomous agent finance"
+      - "LLM trading"
+      - "AI financial advisor"
+      - "multi-agent market"
+      - "reinforcement learning portfolio"
+      - "NLP financial"
+      - "agentic finance"
+      - "AI risk management"
+      - "robo-advisor"
+      - "DeFi agent"
+    max_results: 50
+
+  github:
+    enabled: true
+    interval_hours: 12
+    search_queries:
+      - "autonomous agent finance"
+      - "LLM trading bot"
+      - "AI financial analysis"
+      - "fintech agent"
+      - "quantitative trading AI"
+      - "DeFi autonomous"
+    min_stars: 10
+    language_filter: ["python", "rust", "typescript"]
+
+  huggingface:
+    enabled: true
+    interval_hours: 12
+    search_queries:
+      - "financial"
+      - "trading"
+      - "finbert"
+      - "sentiment finance"
+      - "credit scoring"
+    tags:
+      - "Text Generation"
+      - "Text Classification"
+
+  youtube:
+    enabled: true
+    interval_hours: 24
+    channels: []  # Add channel IDs to monitor
+    search_queries:
+      - "AI autonomous agent finance"
+      - "LLM trading"
+      - "agentic AI fintech"
+
+  twitter:
+    enabled: false  # Enable when tweepy credentials ready
+    interval_hours: 6
+    accounts: []    # Add @handles to monitor
+    hashtags:
+      - "#AIFinance"
+      - "#FinTechAI"
+      - "#AgenticAI"
+      - "#QuantTrading"
+
+  rss:
+    enabled: true
+    interval_hours: 12
+    feeds:
+      - url: "https://a16z.com/feed/"
+        name: "a16z"
+      - url: "https://www.sequoiacap.com/feed/"
+        name: "Sequoia"
+      # Add more feeds as discovered
+
+  podcasts:
+    enabled: true
+    interval_hours: 24
+    feeds: []  # Add podcast RSS feed URLs
+
+domains:
+  trading:
+    keywords:
+      - "trading"
+      - "market making"
+      - "HFT"
+      - "high frequency"
+      - "execution"
+      - "order book"
+      - "algorithmic trading"
+      - "quant"
+      - "alpha"
+  risk:
+    keywords:
+      - "risk management"
+      - "VaR"
+      - "stress test"
+      - "credit risk"
+      - "counterparty"
+      - "exposure"
+  compliance:
+    keywords:
+      - "compliance"
+      - "AML"
+      - "KYC"
+      - "regulatory"
+      - "regtech"
+      - "audit"
+  advisory:
+    keywords:
+      - "advisor"
+      - "robo-advisor"
+      - "wealth management"
+      - "portfolio"
+      - "financial planning"
+  insurance:
+    keywords:
+      - "insurance"
+      - "insurtech"
+      - "actuarial"
+      - "claims"
+      - "underwriting"
+  credit:
+    keywords:
+      - "credit scoring"
+      - "lending"
+      - "loan"
+      - "underwriting"
+      - "creditworthiness"
+  defi:
+    keywords:
+      - "DeFi"
+      - "decentralized finance"
+      - "smart contract"
+      - "yield"
+      - "DEX"
+      - "liquidity"
+  payments:
+    keywords:
+      - "payment"
+      - "remittance"
+      - "CBDC"
+      - "stablecoin"
+      - "cross-border"
+  data:
+    keywords:
+      - "alternative data"
+      - "NLP finance"
+      - "sentiment analysis"
+      - "financial text"
+      - "earnings call"
