@@ -91,7 +91,9 @@ async def seed_notebooklm(
 
 
 async def run_seed(
-    dry_run: bool = False, notebook: str | None = None,
+    dry_run: bool = False,
+    notebook: str | None = None,
+    force: bool = False,
 ):
     config_path = Path("config/sources.yaml")
     db = Database(Path("data/ygn_finance.db"))
@@ -100,6 +102,7 @@ async def run_seed(
     console.print("[bold cyan]Seeding YGN-FINANCE...[/bold cyan]")
     inserted = await seed_database(db)
     seeds = _load_seeds()
+    all_sources = [_to_source(raw) for raw in seeds]
     console.print(
         f"[green]{len(inserted)} new / {len(seeds)} total[/green]"
     )
@@ -111,8 +114,7 @@ async def run_seed(
     table.add_column("Type")
     table.add_column("Status")
 
-    for raw in seeds:
-        source = _to_source(raw)
+    for source in all_sources:
         is_new = any(s.url == source.url for s in inserted)
         table.add_row(
             str(source.score),
@@ -127,12 +129,16 @@ async def run_seed(
         console.print("[yellow]Dry run — skipping NLM push[/]")
         return
 
-    if not inserted:
+    to_push = all_sources if force else inserted
+    if not to_push:
         console.print("[yellow]No new sources to push[/]")
+        console.print("[dim]Use --force to push all sources[/]")
         return
 
-    console.print(f"\n[cyan]Pushing {len(inserted)} to NLM...[/]")
-    await seed_notebooklm(inserted, config_path)
+    console.print(
+        f"\n[cyan]Pushing {len(to_push)} to NLM...[/]"
+    )
+    await seed_notebooklm(to_push, config_path)
     console.print("[bold green]Seeding complete![/bold green]")
 
 
@@ -148,9 +154,19 @@ def main():
         "--notebook", type=str,
         help="Only seed a specific notebook",
     )
+    parser.add_argument(
+        "--force", action="store_true",
+        help="Push all sources even if already in DB",
+    )
     args = parser.parse_args()
 
-    asyncio.run(run_seed(dry_run=args.dry_run, notebook=args.notebook))
+    asyncio.run(
+        run_seed(
+            dry_run=args.dry_run,
+            notebook=args.notebook,
+            force=args.force,
+        ),
+    )
 
 
 if __name__ == "__main__":

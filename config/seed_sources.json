@@ -190,5 +190,189 @@
     "domains": ["data", "compliance"],
     "source_type": "arxiv",
     "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2408.06361",
+    "title": "LLM Agent in Financial Trading: A Survey (Mar 2026)",
+    "summary": "Definitive survey on LLM agents for trading: architectures, memory, tools, multi-agent.",
+    "domains": ["trading"],
+    "source_type": "arxiv",
+    "score": 10
+  },
+  {
+    "url": "https://arxiv.org/abs/2412.20138",
+    "title": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
+    "summary": "Multi-agent framework mirroring real trading desks with analyst/trader/risk roles.",
+    "domains": ["trading", "risk"],
+    "source_type": "arxiv",
+    "score": 10
+  },
+  {
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "title": "TauricResearch/TradingAgents",
+    "summary": "Multi-agent trading desk v0.2.0. Supports GPT-5, Gemini 3, Claude 4, Grok 4.",
+    "domains": ["trading", "risk"],
+    "source_type": "github",
+    "score": 10
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.02227",
+    "title": "Orchestration Framework: From Algorithmic to Agentic Trading",
+    "summary": "FinAgent orchestration mapping algo pipeline to intelligent agents. 47% return.",
+    "domains": ["trading"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.10971",
+    "title": "AI-Trader: Benchmarking Autonomous Agents in Real-Time Markets",
+    "summary": "First live, data-uncontaminated benchmark for LLM agents across stocks and crypto.",
+    "domains": ["trading", "data"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2505.07078",
+    "title": "FINSABER: Can LLM Strategies Outperform in Long Run?",
+    "summary": "20-year backtests show LLM trading advantages deteriorate over time. Key sobering result.",
+    "domains": ["trading", "risk"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2510.12189",
+    "title": "Agent-Based Simulation of Financial Market with LLMs",
+    "summary": "LLMs emulate heterogeneous trading decisions, studying emergent market dynamics.",
+    "domains": ["trading", "risk"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2509.04541",
+    "title": "Finance-Grounded Optimization for Algorithmic Trading",
+    "summary": "Loss functions from Sharpe ratio, PnL, MaxDrawdown for training trading agents.",
+    "domains": ["trading"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.11933",
+    "title": "The Agentic Regulator: AI Governance Framework for Finance",
+    "summary": "Novel governance using agents as regulators. Traditional frameworks insufficient.",
+    "domains": ["compliance", "risk"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2502.05439",
+    "title": "Agentic AI Systems for Financial Services: Modeling Crews",
+    "summary": "Multi-agent crews for model dev, risk management, compliance checking.",
+    "domains": ["risk", "compliance"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2502.15865",
+    "title": "Auditing LLM Agents in Finance Must Prioritize Risk",
+    "summary": "Three-level risk taxonomy for financial AI: model, workflow, system level.",
+    "domains": ["risk", "compliance"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2602.23373",
+    "title": "Agentic LLM Framework for AML Adverse Media Screening",
+    "summary": "LLM+RAG for automated adverse media screening in AML/KYC compliance.",
+    "domains": ["compliance", "risk"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2511.06448",
+    "title": "When AI Agents Collude: Financial Fraud Risks by LLM Agents",
+    "summary": "LLM agents spontaneously develop coordinated fraudulent behaviors in multi-agent systems.",
+    "domains": ["risk", "compliance"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2510.00332",
+    "title": "When Hallucination Costs Millions: AI Agents in Financial Markets",
+    "summary": "Models achieve only 67.4% accuracy with financial tools vs 80% human baseline.",
+    "domains": ["risk", "trading"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2506.04133",
+    "title": "TRiSM for Agentic AI: Trust, Risk, Security Management",
+    "summary": "Full attack surface review of multi-agent financial systems with governance framework.",
+    "domains": ["risk", "compliance"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2507.22758",
+    "title": "MASCA: Multi-Agent System for Credit Assessment",
+    "summary": "Specialized agents evaluate credit dimensions and vote on loan approvals.",
+    "domains": ["credit"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2512.09506",
+    "title": "CNFinBench: Expertise, Autonomy, and Integrity in Finance",
+    "summary": "Chinese financial benchmark with 29 subtasks testing behavioral integrity.",
+    "domains": ["compliance", "data"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2504.02281",
+    "title": "FinRL Contests: Benchmarking Financial RL Agents",
+    "summary": "Three years of DRL trading contests with 200+ participants from 100+ institutions.",
+    "domains": ["trading"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2405.14767",
+    "title": "FinRobot: Four-Layer Architecture for Financial AI Agents",
+    "summary": "Multi-source LLMs, LLMOps, financial algorithms, autonomous analyst reports.",
+    "domains": ["advisory", "trading", "data"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://github.com/Open-Finance-Lab/AgenticTrading",
+    "title": "Open-Finance-Lab/AgenticTrading",
+    "summary": "Reference platform for agentic trading agents, used for FinAI Contest 2025.",
+    "domains": ["trading"],
+    "source_type": "github",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2412.18174",
+    "title": "InvestorBench: Benchmark for Financial Decision-Making with LLM Agents",
+    "summary": "First benchmark for LLM agents across stocks, crypto, and ETFs decisions.",
+    "domains": ["trading", "advisory"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2508.02292",
+    "title": "FinWorld: All-in-One Platform for Financial AI Research",
+    "summary": "Unified platform: data collection, preprocessing, strategy dev, backtesting, deployment.",
+    "domains": ["trading", "data"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2504.10789",
+    "title": "Can LLMs Trade? Testing Financial Theories with Agent Simulations",
+    "summary": "Simulated stock market with LLMs testing efficient markets and price discovery.",
+    "domains": ["trading", "risk"],
+    "source_type": "arxiv",
+    "score": 8
   }
 ]
