@@ -1,7 +1,8 @@
 """Tests for the notebook rotation manager."""
 
-import pytest
 from unittest.mock import AsyncMock
+
+import pytest
 
 from src.notebooklm.rotation import RotationManager
 

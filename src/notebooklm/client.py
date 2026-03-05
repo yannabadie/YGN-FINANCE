@@ -143,7 +143,10 @@ class NLMClient:
         if self.cache_path.exists():
             try:
                 self._cache = json.loads(self.cache_path.read_text())
-                logger.debug("Loaded notebook cache from %s: %d entries", self.cache_path, len(self._cache))
+                logger.debug(
+                    "Loaded notebook cache from %s: %d entries",
+                    self.cache_path, len(self._cache),
+                )
             except (json.JSONDecodeError, OSError) as exc:
                 logger.warning("Failed to load notebook cache: %s", exc)
                 self._cache = {}

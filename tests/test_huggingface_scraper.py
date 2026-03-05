@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import pytest
-
 from src.scrapers.huggingface_scraper import HuggingFaceScraper
 from src.storage.models import DiscoveredSource, SourceType
 

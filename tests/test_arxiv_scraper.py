@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import pytest
-
 from src.scrapers.arxiv_scraper import ArxivScraper
 from src.storage.models import DiscoveredSource, SourceType
 

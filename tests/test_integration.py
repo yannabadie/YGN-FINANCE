@@ -24,7 +24,9 @@ def config() -> AppConfig:
     return load_config(CONFIG_PATH)
 
 
-def test_full_pipeline_dry_run(config: AppConfig, tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+def test_full_pipeline_dry_run(
+    config: AppConfig, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
     """Build the full pipeline from real config and verify wiring.
 
     Ensures that:
