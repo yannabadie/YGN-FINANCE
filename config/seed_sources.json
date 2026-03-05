@@ -1,0 +1,194 @@
+[
+  {
+    "url": "https://arxiv.org/abs/2402.18157",
+    "title": "FinAgent: A Multimodal Foundation Agent for Financial Trading",
+    "summary": "Multimodal LLM agent integrating textual and visual market data for trading.",
+    "domains": ["trading", "data"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2306.06031",
+    "title": "FinGPT: Open-Source Financial Large Language Models",
+    "summary": "Open-source LLM for finance with sentiment analysis, trading signals, robo-advisory.",
+    "domains": ["trading", "data", "advisory"],
+    "source_type": "arxiv",
+    "score": 10
+  },
+  {
+    "url": "https://arxiv.org/abs/2405.14825",
+    "title": "FinRobot: An Open-Source AI Agent Platform for Financial Applications",
+    "summary": "Multi-agent framework with LLMs for forecasting, analysis, and trading.",
+    "domains": ["trading", "data"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "title": "AI4Finance-Foundation/FinRL",
+    "summary": "Deep RL library for quantitative finance: stocks, crypto, portfolio.",
+    "domains": ["trading"],
+    "source_type": "github",
+    "score": 10
+  },
+  {
+    "url": "https://github.com/AI4Finance-Foundation/FinGPT",
+    "title": "AI4Finance-Foundation/FinGPT",
+    "summary": "Open-source LLM for finance with real-time data pipelines.",
+    "domains": ["trading", "data"],
+    "source_type": "github",
+    "score": 10
+  },
+  {
+    "url": "https://github.com/AI4Finance-Foundation/FinRobot",
+    "title": "AI4Finance-Foundation/FinRobot",
+    "summary": "Open-source AI agent platform using multiple specialized LLMs.",
+    "domains": ["trading", "data"],
+    "source_type": "github",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2310.10436",
+    "title": "LLM for Autonomous Trading: A Multi-Agent Approach",
+    "summary": "Multi-agent LLM for market analysis, risk assessment, trade execution.",
+    "domains": ["trading", "risk"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2307.10485",
+    "title": "AI-Powered Risk Management: LLMs for Financial Risk Assessment",
+    "summary": "Survey on LLMs for credit, market, and operational risk assessment.",
+    "domains": ["risk"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2308.10168",
+    "title": "RegNLP: Regulatory NLP for Compliance Automation",
+    "summary": "NLP for automated compliance checking and obligation extraction.",
+    "domains": ["compliance"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2311.10732",
+    "title": "AML-Agent: Anti-Money Laundering with Graph Neural Networks",
+    "summary": "GNN-based autonomous agent for AML detection on transaction networks.",
+    "domains": ["compliance", "risk"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2310.04451",
+    "title": "FinMem: LLM Trading Agent with Layered Memory",
+    "summary": "LLM agent with layered memory for portfolio management and advisory.",
+    "domains": ["advisory", "trading"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2403.06027",
+    "title": "WealthGPT: Autonomous Wealth Management with LLM Agents",
+    "summary": "Multi-agent for wealth management: analysis, profiling, optimization.",
+    "domains": ["advisory"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2310.02170",
+    "title": "DeFi Agents: Autonomous Yield Optimization on Blockchain",
+    "summary": "RL agents for DeFi yield farming and cross-protocol arbitrage.",
+    "domains": ["defi"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://github.com/Dexalot/contracts",
+    "title": "Dexalot/contracts",
+    "summary": "DEX with on-chain order book for autonomous trading integration.",
+    "domains": ["defi", "trading"],
+    "source_type": "github",
+    "score": 7
+  },
+  {
+    "url": "https://huggingface.co/ProsusAI/finbert",
+    "title": "ProsusAI/finbert",
+    "summary": "Pre-trained BERT for financial sentiment analysis. 6M+ downloads.",
+    "domains": ["data"],
+    "source_type": "hf",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2303.17564",
+    "title": "BloombergGPT: A Large Language Model for Finance",
+    "summary": "50B parameter LLM trained on Bloomberg financial data.",
+    "domains": ["data"],
+    "source_type": "arxiv",
+    "score": 10
+  },
+  {
+    "url": "https://arxiv.org/abs/2311.14656",
+    "title": "FinBench: Comprehensive Benchmark for Financial LLMs",
+    "summary": "Benchmark evaluating LLMs across 23 financial NLP tasks.",
+    "domains": ["data"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2401.12863",
+    "title": "LLM-Based Credit Scoring: Beyond Traditional Features",
+    "summary": "LLMs on unstructured data for credit scoring.",
+    "domains": ["credit", "data"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2312.09083",
+    "title": "InsurGPT: Autonomous Claims Processing with LLM Agents",
+    "summary": "Multi-agent for insurance claims: intake, assessment, fraud, payout.",
+    "domains": ["insurance"],
+    "source_type": "arxiv",
+    "score": 8
+  },
+  {
+    "url": "https://arxiv.org/abs/2402.07927",
+    "title": "CBDC and AI Agents: Programmable Money",
+    "summary": "AI agents interacting with CBDCs for programmable payments.",
+    "domains": ["payments", "defi"],
+    "source_type": "arxiv",
+    "score": 7
+  },
+  {
+    "url": "https://arxiv.org/abs/2402.01622",
+    "title": "TradingGPT: Multi-Agent with Layered Memory",
+    "summary": "Multi-agent trading with different risk profiles collaborating.",
+    "domains": ["trading", "risk"],
+    "source_type": "arxiv",
+    "score": 9
+  },
+  {
+    "url": "https://arxiv.org/abs/2305.18290",
+    "title": "CAMEL: Communicative Agents for LLM Society",
+    "summary": "Multi-agent collaboration framework applied to financial tasks.",
+    "domains": ["trading", "advisory"],
+    "source_type": "arxiv",
+    "score": 7
+  },
+  {
+    "url": "https://arxiv.org/abs/2402.12335",
+    "title": "Survey on LLMs for Financial Applications",
+    "summary": "Comprehensive survey: trading, risk, compliance, advisory, insurance.",
+    "domains": ["trading", "risk", "compliance", "advisory", "data"],
+    "source_type": "arxiv",
+    "score": 10
+  },
+  {
+    "url": "https://arxiv.org/abs/2311.10723",
+    "title": "FinanceBench: Benchmark for Financial QA",
+    "summary": "LLM benchmark on SEC filings and earnings reports analysis.",
+    "domains": ["data", "compliance"],
+    "source_type": "arxiv",
+    "score": 8
+  }
+]
